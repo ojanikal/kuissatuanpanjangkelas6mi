@@ -1,0 +1,2 @@
+# kuissatuanpanjangkelas6mi
+kuissatuanpanjangkelas6mi
